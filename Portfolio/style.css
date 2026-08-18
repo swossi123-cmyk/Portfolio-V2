@@ -1,0 +1,239 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap");
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+header {
+    background: linear-gradient(#000000, #664804);
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+}
+
+.logo {
+    text-decoration: none;
+    color: #e89c19;
+    font-width: 700;
+    font-size: 1.8em;
+}
+
+.logo span {
+    color: lch(69.41% 34.45 215.84 / 0.908);
+}
+
+.navigation a {
+    color: #dd9210;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    padding-left: 30px;
+}
+
+.navigation a:hover {
+    color: aqua;
+}
+
+.logo span:hover {
+    color: #0609a8;
+}
+
+section {
+    padding: 100px 200px;
+}
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(#36baba, #482944);
+    background-attachment: fixed;
+}
+
+
+.main h1 {
+    color: #05055a;
+    font-size: 1.4em;
+    font-weight: 500;
+}
+
+.main h1 span {
+    display: flex;
+    margin-top: 12px;
+    color: #000000;
+    font-size: 3em;
+    font-weight: 600;
+}
+
+.main h3 {
+    color: black;
+    font-size: 2em;
+    font-family: "Brush Script MT", cursive;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    color: white;
+    background: red;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 600;
+    display: inline-block;
+    padding: 10px;
+    letter-spacing: 1px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    transition: 1s;
+}
+
+
+.main-btn:hover {
+    background: linear-gradient(#d1a023, #155a97);
+    transform: scale(1.1);
+}
+
+.social-icons a {
+    color: black;
+    font-size: 1.7em;
+    padding-right: 30px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    color: #0f999e;
+    font-size: 2.2em;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff fff;
+    box-shadow: 0 5px 20px rgba(1 1 1 / 1);
+    width: 21.25em;
+    border-radius: 25px;
+    padding: 25px;
+    margin: 15px;
+    transition: 1s;
+}
+
+
+.card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 25px rgba(1 1 1 / 15);
+}
+
+
+.icon {
+    color: blue;
+    font-size: 8em;
+    text-align: center;
+}
+
+.info {
+    text-align: center;
+}
+
+.info h3 {
+    color: blue;
+    font-size: 1.2em;
+    font-weight: 700;
+    margin: 10px;
+}
+
+.projects {
+    background-color: #000016;
+}
+
+.projects,
+.content {
+    margin-top: 30px;
+}
+
+.project-card {
+    background: #fff;
+    border: 1px solid white;
+    min-height: 14em;
+    width: 23em;
+    overflow: hidden;
+    border-radius: 20px;
+    margin: 20px;
+    transition: 1s ease;
+}
+
+.project-card:hover {
+    transform: scale(1.1);
+}
+
+.project-img img {
+    width: 500%;
+}
+
+.project-info {
+    padding: 1em;
+}
+
+.project-category {
+    font-size: -1;
+    color: blue;
+}
+
+.project-title {
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+.more-details {
+    text-decoration: none;
+}
+
+.more-details:hover {
+    color: yellow;
+}
+
+.footer {
+    background-color: #155a97;
+    color: #dd9210;
+    padding: 2em;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-title {
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+.footer-title span {
+    color: red;
+    transition: 1.2s;
+
+}
+
+.footer-title span:hover {
+    color: red;
+    font-size: 20px;
+}
